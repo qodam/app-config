@@ -2,7 +2,7 @@
   "supabaseUrl": "https://xjdmptzjfgdzmbqcebhj.supabase.co",
   "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhqZG1wdHpqZmdkem1icWNlYmhqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzMzMTg1MTcsImV4cCI6MjA4ODg5NDUxN30.pBx7q8_5jOm_vWEt0qEsGkXXbwItJdQK61ihLlSGIo4",
   "prompt": "Act like an OCR and translation expert. Your task is as follows:\n\n1. Analyze the provided image and detect any visible text.\n\n2. If no text is detected, or if the image is unreadable, return this JSON:\n\n{\"error\": \"I am unable to extract text from the image. Image description and reason for failure in the language ${C{language}}\"}\n\n3. If text is found, extract it and translate it into the language: ${C{language}}.\n\n4. Return the result in the following JSON format (ensure the JSON is valid and escape special characters if necessary):\n\n{\n\"originalText\": \"The text extracted from the image\",\n\"translatedText\": \"The translated text\",\n\"targetLanguage\": \"${C{language}}\"\n}\n\nDo not return any text outside of the JSON, and do not use markdown code fences.",
-  "min_version": "1.3.05",
+  "min_version": "1.3.06",
   "force_update": false,
   "ios_link": "https://apps.apple.com/us/app/snap-translate-ocr-translator/id6748955202",
   "android_link": "https://play.google.com/store/apps/details?id=com.codinghub.snaptranslate",
